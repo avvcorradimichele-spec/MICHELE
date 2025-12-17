@@ -1,0 +1,7 @@
+{
+  "name": "Parole Magiche 1.0",
+  "description": "Un gioco educativo per bambini di prima elementare per imparare a comporre parole lunghe (3-5 sillabe) con l'aiuto dell'IA.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
